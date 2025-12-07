@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerenciador de Time</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gerenciador de Times</h1>
+  </header>
+
+  <main>
+    <section class="add-pokemon">
+        <button id="addPokemonBtn">+ Adicionar Pokémon</button>
+        <button id="exportBtn">⬇ Exportar JSON</button>
+        <input type="file" id="importInput" accept="application/json" hidden />
+        <button id="importBtn">⬆ Importar JSON</button>
+    </section>
+
+
+    <section id="pokemonList" class="pokemon-list"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

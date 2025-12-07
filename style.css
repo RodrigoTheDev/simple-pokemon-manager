@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #333;
+}
+
+header {
+  background-color: #d32f2f;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.add-pokemon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 16px;
+}
+
+.add-pokemon button {
+  flex: 1 1 160px;
+  max-width: 220px;
+  min-height: 44px;
+  font-size: 15px;
+}
+
+
+.pokemon-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 16px;
+}
+
+@media (min-width: 600px) {
+  .pokemon-list {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .pokemon-list {
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  }
+}
+
+.pokemon-card {
+  background: #fff;
+  border: 2px solid #d32f2f;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.pokemon-card h2 {
+  margin: 0 0 10px;
+  color: #d32f2f;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* ===== campos ===== */
+
+.field {
+  margin-bottom: 10px;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+/* ===== stats ===== */
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Mobile: stats em coluna */
+@media (max-width: 420px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== movimentos ===== */
+
+.moves-field {
+  display: grid;
+  gap: 8px;
+}
+
+.moves-field input {
+  padding: 10px;
+  font-size: 15px;
+}
+
+/* ===== HP ===== */
+
+.hp-bar-container {
+  background-color: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 18px;
+  margin: 10px 0 4px;
+  border: 1px solid #ccc;
+}
+
+.hp-bar {
+  height: 100%;
+  width: 100%;
+  background-color: #4caf50;
+  transition: width 0.3s ease;
+}
+
+.hp-text {
+  text-align: right;
+  font-size: 12px;
+  color: #555;
+}
+
+/* ===== botoes  ===== */
+
+button {
+  font-family: inherit;
+}
+
+#addPokemonBtn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#addPokemonBtn:hover {
+  background-color: #b71c1c;
+}
+
+#exportBtn,
+#importBtn {
+  background-color: #fff;
+  color: #d32f2f;
+  border: 2px solid #d32f2f;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#exportBtn:hover,
+#importBtn:hover {
+  background-color: #d32f2f;
+  color: white;
+}
+
+.remove-btn {
+  margin-top: 10px;
+  width: 100%;
+  border: none;
+  padding: 12px;
+  background-color: #c62828;
+  color: white;
+  border-radius: 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background-color: #8e0000;
+}
+
+/* ===== mobile ===== */
+
+input:focus {
+  outline: none;
+  border-color: #d32f2f;
+  box-shadow: 0 0 0 2px rgba(211, 47, 47, 0.15);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ===== card ===== */
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggle-btn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.toggle-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* ===== colapsável ===== */
+
+.card-body {
+  margin-top: 10px;
+}
+
+.pokemon-card.collapsed .card-body {
+  display: none;
+}
+
+.pokemon-card.collapsed .toggle-btn {
+  background-color: #4caf50;
+}
